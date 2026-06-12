@@ -6,4 +6,4 @@ A simple fitness landing page built with HTML and CSS.
 
 <!-- Replace with your Vercel deployment link -->
 
-https://your-project-name.vercel.app
+https://fitness-landing-page-blush.vercel.app/
